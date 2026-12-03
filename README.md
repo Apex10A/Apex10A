@@ -1,13 +1,8 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/54b6c068097599.5b50bca476b9b.gif" width="100%" alt="header"/>
-</div>
-
 <h1 align="center">Praise Afolabi</h1>
-<h3 align="center">Frontend Engineer</h3>
+<h3 align="center">Frontend Engineer · Next.js · TypeScript · React Native</h3>
 
 <p align="center">
-  I build accessible, pixel-perfect experiences for the web.
+  I build accessible, fast, well-tested interfaces for products people use every day.
 </p>
 
 <p align="center">
@@ -18,23 +13,27 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://x.com/dev_apexxr" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="mailto:pafolabi740@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Apex10A&style=for-the-badge&color=4f46e5" alt="Profile views"/>
 </p>
 
 ---
 
 ## About me
 
-Frontend engineer with 3+ years building production applications across fintech, NGO platforms, and travel tech. I work at the intersection of design and engineering — I care as much about the code behind the UI as the UI itself.
+Frontend engineer with 1.5+ years of professional experience building production applications across sports-tech, travel, and fintech in Lagos. I work at the intersection of design and engineering. I care as much about the code behind the UI as the UI itself.
 
-Currently at **Cleaques**, building the frontend for a diaspora-focused travel platform covering flights, stays, and rides. Previously at **VeendHQ** (Techstars-backed), where I owned critical financial flows including loan applications and repayment dashboards across Next.js and React Native.
+**Most recently at Cleaques (Oct 2025 – Nov 2026)**, where I built the frontends of two production platforms with Next.js and TypeScript:
 
-Beyond shipping features, I take **testing seriously as part of my engineering practice** — I write multi-layer test suites covering unit, integration, and E2E layers using Vitest, Playwright, and React Testing Library.
+- **Cleaques Sport**: the full web client for a grassroots sports platform, including competitions, leaderboards, a marketplace, wallet, and referral flows with Stripe payments.
+- **Cleaques Bookings**: a multi-sided travel marketplace (130+ routes, three user roles). I built the vendor dashboard and the admin panel on my own, plus the booking flows, on a resilient API layer with JWT refresh and retry handling.
+
+**Before that, at VeendHQ (Techstars-backed)**, I owned critical financial flows, including loan applications and repayment dashboards, across Next.js and React Native.
+
+I take **testing seriously as part of my engineering practice**. I write multi-layer test suites covering unit, integration, and E2E layers using Vitest, Playwright, and React Testing Library.
 
 Two-time finalist at **HNG Internship**, one of Africa's most competitive developer programs.
 
@@ -58,11 +57,16 @@ Two-time finalist at **HNG Internship**, one of Africa's most competitive develo
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white)
 
-**State Management**
+**State & Data**
 
 ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=react&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+
+**Backend & Data**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Testing**
 
@@ -78,29 +82,10 @@ Two-time finalist at **HNG Internship**, one of Africa's most competitive develo
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-## GitHub stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Apex10A&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apex10A&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Apex10A&theme=tokyonight&hide_border=true" alt="streak stats"/>
-</div>
-
----
-
-## Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Apex10A&theme=tokyonight&no-frame=true&row=1&column=6" alt="trophies"/>
-</div>
-
 ---
 
 <div align="center">
-  <i>Open to frontend engineering roles — remote or onsite.</i>
+  <b>Open to frontend engineering roles. Lagos onsite or remote.</b>
   <br/>
   <a href="mailto:pafolabi740@gmail.com">pafolabi740@gmail.com</a>
 </div>
