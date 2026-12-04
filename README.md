@@ -85,7 +85,7 @@ Two-time finalist at **HNG Internship**, one of Africa's most competitive develo
 ---
 
 <div align="center">
-  <b>Open to frontend engineering roles. Lagos onsite or remote.</b>
+  <b>Open to International frontend engineering roles.</b>
   <br/>
   <a href="mailto:pafolabi740@gmail.com">pafolabi740@gmail.com</a>
 </div>
